@@ -50,7 +50,7 @@ Notes marked `hide` should be skipped. Use `item.url` for links.
 
 Jake writes these as normal Obsidian notes. Keep property names short, lowercase and flat. Obsidian's property editor handles nested objects badly.
 
-**Job** – shows on the rumour board and the job board page
+**Job** – shows on the home page job board and the job board page
 ```yaml
 type: job
 status: open        # open | taken | done | failed
@@ -121,7 +121,7 @@ Home dashboard (`index.beforeContent`, only when the home note has `hub: home`):
 1. Banner: note title, `world-date`, next-session card (hide it client-side once the date has passed, because Forestry only rebuilds on publish)
 2. "The valley right now": `headlines` (inline markdown bold/italic only)
 3. Map card: if `/hexcrawl-map.json` exists, fetch it client-side and show the explored count and a link to the map note, plus the map image and latest explored hex when the JSON provides them (the `explored`, `latest` and `image` fields are being added to hexcrawl-map, so older versions won't have them). Hide the card if the fetch fails.
-4. Rumour board: open and taken jobs as pinned notices, newest first, capped (setting), link to the job board page
+4. Job board: open and taken jobs as pinned notices, newest first, capped (setting), link to the job board page
 5. Expedition log: latest N sessions with party, hex chips linking to `<map>?hex=N`, summary
 6. Overheard: `rumours`, show 3 at random client-side (setting: all / random 3)
 7. Rebuilding Fellgard: facilities as progress bars

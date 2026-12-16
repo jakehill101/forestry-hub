@@ -1,7 +1,7 @@
 {
   "id": "campaign-hub",
   "name": "Campaign Hub",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "description": "Turns a Digital Garden into a hub for a West Marches tabletop campaign: a home dashboard built from job, session, character and facility notes, plus job board, expedition log, roster and rebuild pages.",
   "author": "Jake Hill",
   "hooks": "index.js",
@@ -20,8 +20,8 @@
   "settings": [
     {
       "key": "rumourBoardCount",
-      "name": "Jobs on the rumour board",
-      "description": "How many open or taken jobs the home page pins to the rumour board. The rest are on the job board page.",
+      "name": "Jobs on the home page",
+      "description": "How many open or taken jobs the home page shows on its job board. The rest are on the job board page.",
       "type": "number",
       "default": 4
     },

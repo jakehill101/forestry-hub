@@ -97,7 +97,7 @@ test("jobs sort newest first, undated last", () => {
   assert.equal(titles[titles.length - 1], "Salt for the winter");
 });
 
-test("the rumour board is open and taken jobs only", () => {
+test("the home job board is open and taken jobs only", () => {
   assert.ok(model.board.length > 0);
   assert.ok(model.board.every((job) => job.status === "open" || job.status === "taken"));
 });

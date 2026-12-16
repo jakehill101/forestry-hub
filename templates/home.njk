@@ -73,7 +73,7 @@
 
   {% if ch_data.board.length %}
     <section class="ch-card">
-      {{ ch.cardHead("Rumour board", ch_data.hubPages.jobs, "All jobs") }}
+      {{ ch.cardHead("Job board", ch_data.hubPages.jobs, "All jobs") }}
       <div class="ch-jobs">
         {% for ch_job in ch_data.board | campaignHubLimit(pluginSettings.rumourBoardCount, 4) %}
           {{ ch.jobCard(ch_job, ch_data.mapNote) }}

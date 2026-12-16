@@ -47,7 +47,7 @@
   </p>
 {% endmacro %}
 
-{# One notice on the rumour board. #}
+{# One notice on the home page job board. #}
 {% macro jobCard(job, mapNote) %}
   <article class="ch-job ch-job-{{ job.status }}">
     <h3>{% if job.url %}<a href="{{ job.url }}">{{ job.title }}</a>{% else %}{{ job.title }}{% endif %}</h3>

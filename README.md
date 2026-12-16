@@ -37,7 +37,7 @@ stays hidden, which is deliberate: the plugin shows nothing until you opt in.
 - a banner with the title, the in-world date and the next session
 - *The valley right now* — the headlines you wrote on the home note
 - a map card, filled in from the hexcrawl-map plugin's data
-- the rumour board — open and taken jobs, newest first
+- the job board — open and taken jobs, newest first
 - the expedition log — the most recent sessions, with hexes linked into the map
 - *Overheard* — your rumours, three at random on each visit
 - the rebuild tracker, and the roster with expedition counts
@@ -181,7 +181,7 @@ Obsidian → Settings → Digital Garden → Plugins → Campaign Hub.
 
 | Setting | Default | What it does |
 |---|---|---|
-| Jobs on the rumour board | 4 | How many open or taken jobs the home page pins up |
+| Jobs on the home page | 4 | How many open or taken jobs the home page pins up |
 | Expeditions on the home page | 3 | How many recent sessions the home page lists |
 | Overheard rumours | random 3 | Three at random on each visit, or all of them |
 | Hex map data | `/hexcrawl-map.json` | Where the map card reads its data |
